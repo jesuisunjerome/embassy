@@ -350,7 +350,7 @@ export default function Navbar() {
   }, [mobileMenu]);
 
   return (
-    <header className="sticky top-0 z-[90] border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
+    <header className="sticky top-0 z-90 border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-8xl items-center justify-between gap-5 px-4 py-3">
         <Link to="/" className="group flex min-w-0 items-center gap-3">
           <div className="relative flex size-14 shrink-0 items-center justify-center rounded-full bg-white shadow-[0_10px_35px_rgba(15,23,42,0.12)] ring-1 ring-slate-200">
@@ -388,7 +388,8 @@ export default function Navbar() {
                 isServicesActive
                   ? "text-secondary"
                   : "text-slate-600 hover:text-primary"
-              }`}>
+              }`}
+            >
               Services
               <ChevronDown
                 size={16}
@@ -415,7 +416,8 @@ export default function Navbar() {
                         ? "text-secondary"
                         : "bg-slate-50 text-primary hover:bg-slate-100"
                     }`
-                  }>
+                  }
+                >
                   Tous les services
                   <p className="mt-1 text-xs font-medium text-slate-500">
                     Consulter l’ensemble des démarches.
@@ -445,12 +447,14 @@ export default function Navbar() {
                             ? "border-secondary/20 bg-secondary/5"
                             : "border-slate-100 bg-white hover:-translate-y-1 hover:shadow-xl"
                         }`
-                      }>
+                      }
+                    >
                       <div
                         className={`mb-4 flex size-12 items-center justify-center rounded-2xl ${
                           colorStyles[item.color] ||
                           "bg-primary/10 text-primary"
-                        }`}>
+                        }`}
+                      >
                         <Icon size={20} />
                       </div>
 
@@ -474,7 +478,8 @@ export default function Navbar() {
               <NavLink
                 key={item.path}
                 to={item.path}
-                className={desktopLinkClass}>
+                className={desktopLinkClass}
+              >
                 {item.label}
               </NavLink>
             ))}
@@ -483,13 +488,15 @@ export default function Navbar() {
         <div className="hidden shrink-0 items-center gap-3 xl:flex">
           <Link
             to="/contact"
-            className="rounded-full border border-slate-200 px-5 py-3 text-sm font-black text-slate-700 transition hover:border-primary/30 hover:bg-slate-50 hover:text-primary">
+            className="rounded-full border border-slate-200 px-5 py-3 text-sm font-black text-slate-700 transition hover:border-primary/30 hover:bg-slate-50 hover:text-primary"
+          >
             Contact
           </Link>
 
           <Link
             to="/services/rendez-vous"
-            className="inline-flex items-center gap-1 rounded-full bg-primary/80 px-5 py-3 text-sm font-black text-white shadow-xl shadow-primary/20 transition hover:-translate-y-0.5 hover:bg-primary/95">
+            className="inline-flex items-center gap-1 rounded-full bg-primary/80 px-5 py-3 text-sm font-black text-white shadow-xl shadow-primary/20 transition hover:-translate-y-0.5 hover:bg-primary/95"
+          >
             <CalendarDays size={17} />
             Rendez-vous
           </Link>
@@ -499,7 +506,8 @@ export default function Navbar() {
           type="button"
           onClick={() => setMobileMenu(true)}
           className="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-primary shadow-sm xl:hidden"
-          aria-label="Ouvrir le menu">
+          aria-label="Ouvrir le menu"
+        >
           <Menu size={24} />
         </button>
       </div>
@@ -542,7 +550,8 @@ export default function Navbar() {
                   type="button"
                   onClick={() => setMobileMenu(false)}
                   className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-white"
-                  aria-label="Fermer le menu">
+                  aria-label="Fermer le menu"
+                >
                   <X size={18} />
                 </button>
               </div>
@@ -578,7 +587,8 @@ export default function Navbar() {
                   <NavLink
                     key={item.path}
                     to={item.path}
-                    className={mobileLinkClass}>
+                    className={mobileLinkClass}
+                  >
                     {item.label}
                     <ChevronRight size={16} />
                   </NavLink>
@@ -593,7 +603,8 @@ export default function Navbar() {
                     isServicesActive
                       ? "bg-secondary/10 text-secondary"
                       : "bg-white text-primary shadow-sm"
-                  }`}>
+                  }`}
+                >
                   Services consulaires
                   <ChevronDown
                     size={17}
@@ -621,7 +632,8 @@ export default function Navbar() {
                                 ? "bg-secondary/10 text-secondary"
                                 : "bg-white text-slate-700 hover:bg-slate-100"
                             }`
-                          }>
+                          }
+                        >
                           <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-primary/10 text-primary">
                             <Icon size={20} />
                           </div>
