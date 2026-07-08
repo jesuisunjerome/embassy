@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #001266;
+  --color-secondary: #ba002a;
+  --color-secondary-container: #e2223d;
+  --color-surface: #f8f9fd;
+  --color-surface-container-high: #e7e8ec;
+  --color-surface-container-low: #f2f3f7;
+  --color-surface-container-lowest: #ffffff;
+  --color-tertiary-fixed-dim: #f5be54;
+
+  --color-on-primary: #ffffff;
+  --color-on-secondary: #ffffff;
+  --color-on-surface: #191c1f;
+}

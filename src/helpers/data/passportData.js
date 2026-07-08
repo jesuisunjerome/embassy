@@ -1,0 +1,92 @@
+import {
+  AlertTriangle,
+  Baby,
+  FileWarning,
+  Plane,
+  RefreshCcw,
+  ShieldAlert,
+} from "lucide-react";
+
+export const passportSituations = [
+  {
+    id: "first-time",
+    title: "Premier passeport",
+    subtitle: "Première demande",
+    desc: "Pour les citoyens haïtiens qui n’ont jamais obtenu de passeport.",
+    icon: Plane,
+    badge: "Recommandé",
+    documents: [
+      "Acte de naissance original",
+      "Pièce d’identité valide",
+      "Deux photos d’identité récentes",
+      "Justificatif de résidence",
+    ],
+  },
+  {
+    id: "expired",
+    title: "Passeport expiré",
+    subtitle: "Renouvellement",
+    desc: "Pour renouveler un passeport dont la date de validité est dépassée.",
+    icon: RefreshCcw,
+    documents: [
+      "Ancien passeport expiré",
+      "Acte de naissance",
+      "Pièce d’identité valide",
+      "Deux photos d’identité récentes",
+    ],
+  },
+  {
+    id: "damaged",
+    title: "Passeport détérioré",
+    subtitle: "Document abîmé",
+    desc: "Pour remplacer un passeport mouillé, déchiré ou illisible.",
+    icon: FileWarning,
+    documents: [
+      "Passeport détérioré",
+      "Acte de naissance",
+      "Pièce d’identité valide",
+      "Explication de la détérioration",
+    ],
+  },
+  {
+    id: "lost",
+    title: "Passeport perdu",
+    subtitle: "Document introuvable",
+    desc: "Pour déclarer une perte et recevoir une orientation consulaire.",
+    icon: ShieldAlert,
+    urgent: true,
+    documents: [
+      "Déclaration de perte",
+      "Copie du passeport si disponible",
+      "Pièce d’identité alternative",
+      "Acte de naissance",
+    ],
+  },
+  {
+    id: "stolen",
+    title: "Passeport volé",
+    subtitle: "Document déclaré volé",
+    desc: "Pour une situation nécessitant déclaration et assistance.",
+    icon: AlertTriangle,
+    urgent: true,
+    documents: [
+      "Déclaration de vol",
+      "Rapport ou preuve si disponible",
+      "Pièce d’identité alternative",
+      "Acte de naissance",
+    ],
+  },
+  {
+    id: "minor",
+    title: "Passeport mineur",
+    subtitle: "Demande pour enfant",
+    desc: "Pour les demandes concernant les enfants mineurs.",
+    icon: Baby,
+    documents: [
+      "Acte de naissance de l’enfant",
+      "Pièces d’identité des parents",
+      "Autorisation parentale",
+      "Photos d’identité de l’enfant",
+    ],
+  },
+];
