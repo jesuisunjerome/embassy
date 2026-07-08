@@ -15,12 +15,12 @@ export const Home = () => {
       <HeroSection />
       <QuickAccessSection />
       <AmbassadorMessageSection />
-      <ServicesSection />
+      {/* <ServicesSection /> */}
       <HaitiSection />
       <RelationsSection />
       <NewsSection />
       <EventsSection />
-      <CTASection />
+      {/* <CTASection /> */}
       <FinalCTASection />
     </>
   );
