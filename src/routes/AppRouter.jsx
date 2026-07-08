@@ -90,6 +90,12 @@ export default function AppRouter() {
           />
 
           <Route path="/urgences/accident" element={<AccidentPage />} />
+          <Route
+            path="*"
+            element={
+              <PlaceholderPage title="La page que vous recherchez n'existe pas" />
+            }
+          />
         </Route>
       </Routes>
     </BrowserRouter>
