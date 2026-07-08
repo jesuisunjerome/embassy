@@ -20,7 +20,7 @@ import { PertePasseportPage } from "../pages/urgences/PertePasseportPage";
 import { ArrestationDetentionPage } from "../pages/urgences/ArrestationDetentionPage";
 import { UrgenceMedicalePage } from "../pages/urgences/UrgenceMedicalePage";
 import { AccidentPage } from "../pages/urgences/AccidentPage";
-import { Home } from "../pages/Home/Home";
+import { Home } from "../pages/home/HomePage";
 
 const PlaceholderPage = ({ title }) => {
   return (
